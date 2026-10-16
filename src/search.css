@@ -1,0 +1,3 @@
+.search-box input{width:190px;border:1px solid var(--line);background:#fffdf6;border-radius:5px;padding:11px 13px;color:var(--ink);font:13px 'DM Sans';outline-color:var(--coral)}
+.no-results{color:#697e78;text-align:center;padding:40px}
+@media(max-width:760px){.search-box{display:none}}

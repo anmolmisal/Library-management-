@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Libra — College Library</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section id="auth-screen" class="auth-screen">
+    <div class="auth-card">
+      <a class="brand auth-brand" href="#"><span class="brand-mark">L</span><span>libra<span class="brand-dot">.</span></span></a>
+      <p class="eyebrow">Northbridge College Library</p>
+      <h1 id="auth-title">Welcome back</h1>
+      <p id="auth-subtitle" class="auth-subtitle">Choose how you want to continue.</p>
+      <div class="role-switch"><button class="role-btn active" data-role="user">Student</button><button class="role-btn" data-role="admin">Administrator</button></div>
+      <form id="auth-form"></form>
+      <button id="auth-toggle" class="auth-link" type="button">New student? Create an account</button>
+      <p class="demo-note">Students can create an account to sign in. Administrator access is for library staff.</p>
+    </div>
+  </section>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="Libra home"><span class="brand-mark">L</span><span>libra<span class="brand-dot">.</span></span></a>
+      <p class="nav-label">Workspace</p>
+      <nav class="nav-list" aria-label="Main navigation">
+        <button class="nav-item active" data-view="dashboard"><span>⌂</span>Overview</button>
+        <button class="nav-item" data-view="books"><span>▦</span>Browse books</button>
+        <button class="nav-item" data-view="my-books"><span>▤</span>My books <b id="loan-badge">0</b></button>
+        <button class="nav-item" data-view="favorites"><span>♡</span>Favorites</button>
+        <button class="nav-item" data-view="history"><span>↻</span>History</button>
+      </nav>
+      <p class="nav-label secondary-label">Account</p>
+      <nav class="nav-list">
+        <button class="nav-item" data-view="notifications"><span>♧</span>Notifications <b id="notice-badge">0</b></button>
+        <button class="nav-item" data-view="profile"><span>◎</span>My profile</button>
+      </nav>
+      <nav id="admin-nav" class="nav-list admin-nav" aria-label="Admin navigation">
+        <p class="nav-label secondary-label">Administration</p>
+        <button class="nav-item" data-view="admin-dashboard"><span>▣</span>Admin overview</button>
+        <button class="nav-item" data-view="manage-books"><span>✚</span>Manage books</button>
+        <button class="nav-item" data-view="manage-users"><span>♙</span>Students & loans</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-box"><strong>Need a hand?</strong><span>Ask our librarians for help finding your next read.</span><a href="mailto:library@northbridge.edu">Contact library →</a></div>
+        <div class="user-mini"><span class="avatar" id="side-avatar">AJ</span><span><strong id="side-name">Alex Johnson</strong><small id="side-course">Computer Science</small></span><button id="logout-btn" title="Log out">↪</button></div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobile-menu" aria-label="Open menu">☰</button>
+        <div class="breadcrumb">LIBRA <span>/</span> <strong id="page-kicker">OVERVIEW</strong></div>
+        <div class="top-actions"><button class="icon-btn" data-view="notifications" aria-label="Notifications">♧<i id="notice-dot"></i></button><button class="profile-chip" data-view="profile"><span class="avatar small" id="top-avatar">AJ</span><span id="top-name">Alex Johnson</span><span class="chevron">⌄</span></button></div>
+      </header>
+      <section id="view" class="view"></section>
+    </main>
+  </div>
+  <div id="toast-region" aria-live="polite"></div>
+  <div id="modal-root"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

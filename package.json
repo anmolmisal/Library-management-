@@ -1,0 +1,18 @@
+{
+  "name": "leafline-library",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"node --env-file=.env --watch server.js\" \"vite\"",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "node --env-file=.env server.js"
+  },
+  "dependencies": {
+    "concurrently": "latest",
+    "vite": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+  }
+}
