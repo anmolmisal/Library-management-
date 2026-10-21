@@ -1,0 +1,105 @@
+:root {
+  color-scheme: light;
+}
+
+.page-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.book-cover-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+body.dark-mode {
+  color-scheme: dark;
+  --ink: #e4eeee;
+  --muted: #a2b4b5;
+  --line: #344548;
+  --paper: #1d2a2d;
+  --bg: #111a1c;
+  --mint: #24483c;
+  --green: #80d7b2;
+  --navy: #0b1416;
+}
+
+body.dark-mode .sidebar {
+  background: var(--navy);
+}
+
+body.dark-mode .auth-screen {
+  background: linear-gradient(135deg, #142321, #111a1c);
+}
+
+body.dark-mode .auth-card,
+body.dark-mode .panel,
+body.dark-mode .book-card,
+body.dark-mode .stat-card,
+body.dark-mode .profile-card,
+body.dark-mode .date-note {
+  color: var(--ink);
+  background: var(--paper);
+  border-color: var(--line);
+}
+
+body.dark-mode .search-box,
+body.dark-mode .category-select,
+body.dark-mode .auth-field input,
+body.dark-mode .form-field input,
+body.dark-mode .form-field select,
+body.dark-mode .form-field textarea,
+body.dark-mode #profile-form input {
+  color: var(--ink);
+  background: #172326;
+  border-color: var(--line);
+}
+
+body.dark-mode .search-box input {
+  color: var(--ink);
+  background: transparent;
+}
+
+body.dark-mode .topbar {
+  border-color: var(--line);
+}
+
+body.dark-mode .icon-btn,
+body.dark-mode .profile-chip,
+body.dark-mode .breadcrumb strong,
+body.dark-mode .book-card h3 {
+  color: var(--ink);
+}
+
+body.dark-mode .role-switch {
+  background: #172326;
+}
+
+body.dark-mode .role-btn.active {
+  color: var(--ink);
+  background: #263638;
+}
+
+body.dark-mode .notice-card,
+body.dark-mode .data-table td {
+  border-color: var(--line);
+}
+
+body.dark-mode .status,
+body.dark-mode .badge {
+  color: var(--green);
+}
+
+@media (max-width: 700px) {
+  .page-actions {
+    width: 100%;
+  }
+
+  .page-actions > button {
+    flex: 1;
+  }
+}
